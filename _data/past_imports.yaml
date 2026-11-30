@@ -1703,11 +1703,11 @@
     - "assets/images/vehicles/past_imports/xtrail2_1.jpeg"
     - "assets/images/vehicles/past_imports/xtrail2_2.jpeg"
     - "assets/images/vehicles/past_imports/xtrail2_3.jpeg"
-  badge: "Shipping to Mombasa"
+  badge: "Awaiting Delivery to Nairobi"
   link: "inquiry"
   cta: "Similar Inquiry"
   auction_date: "2026-08-18"
-  current_status: "Shipping pending"
+  current_status: "Delivery pending"
   estimated_delivery: "October 2026"
   import_steps_completed:
     - step: "Auction Bidding"
@@ -1726,7 +1726,7 @@
         carrier: "MORNING CINDY"
         estimated_arrival: "2026-10-24"
     - step: "Customs Clearance"
-      date_completed: null
+      date_completed: "2026-10-30"
       details: "Awaiting customs clearance in Kenya after arrival."
     - step: "Final Delivery"
       date_completed: null
@@ -1865,7 +1865,7 @@
     - "assets/images/vehicles/past_imports/serena4.jpeg"
     - "assets/images/vehicles/past_imports/serena5.jpeg"
     - "assets/images/vehicles/past_imports/serena6.jpeg"
-  badge: "Shipping to Mombasa"
+  badge: "Awaiting Customs Clearance"
   link: "inquiry"
   cta: "Similar Inquiry"
   auction_date: "2026-10-03"
@@ -1882,7 +1882,7 @@
       date_completed: "2026-10-27"
       details: "Vehicle inspection will be scheduled after payment confirmation."
     - step: "Shipping"
-      date_completed: null
+      date_completed: "2026-11-30"
       details: "Vehicle will be shipped after inspection and preparation."
       shipping_details:
         carrier: "Morning Cello"

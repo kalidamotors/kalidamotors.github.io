@@ -479,7 +479,7 @@
   chassis_id: "ZNE14-1234567"
   mileage: "210,000 km"
   price: "KES 1,000,000"
-  badge: "Available for Viewing at Ngara"
+  badge: "Sold"
   efficiency: "12-14 km/l"
   paid_for: false
   listed_date: "2026-08-17"
@@ -606,7 +606,7 @@
   seats: "5"
   wheel_size: "18 inches"
   chassis_id: "AVU65-1234567"
-  badge: "Available for Viewing at Limuru"
+  badge: "Sold"
   efficiency: "12-14 km/l"
   paid_for: false
   listed_date: "2026-09-05"
