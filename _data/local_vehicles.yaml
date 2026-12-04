@@ -768,4 +768,28 @@
     - "assets/images/vehicles/local/prado2_13.jpeg"
     - "assets/images/vehicles/local/prado2_14.jpeg"
     - "assets/images/vehicles/local/prado2_15.jpeg"
+
+- id: "h2l9m0n1o"
+  title: "Nissan Serena"
+  year: "2019"
+  grade: "Locally Used"
+  fuel: "Hybrid"
+  transmission: "Auto"
+  mileage: "114,000 km"
+  price: "KES 2,000,000"
+  color: "Red"
+  drive_type: "FWD"
+  engine_model: "HR12DE"
+  engine_size: "1.2L"
+  doors: "5"
+  seats: "7"
+  wheel_size: "16 inches"
+  chassis_id: "C27"
+  badge: "Sold"
+  efficiency: "20-25 km/l"
+  paid_for: false
+  listed_date: "2026-10-03"
+  active: true
+  images:
+    - "assets/images/vehicles/local/serena.jpeg"
     
