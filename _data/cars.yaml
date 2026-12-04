@@ -3223,3 +3223,30 @@
   caution:
     - Higher price point than many competitors
     - Some models may have higher maintenance costs
+
+- name: Lexus RX 450H
+  slug: lexus-rx-450h
+  estimated_total_cost: 5445000
+  costs:
+    cnf: 3200000
+    customs: 2000000
+    clearance: 85000
+    service_fee: 160000
+  category: Crossover SUV
+  image: /assets/images/vehicles/cars/rx450h.jpeg
+
+  short_description: A luxurious and fuel-efficient hybrid SUV that combines advanced technology, elegant design, and smooth performance.
+
+  ideal_for:
+    - Urban commuters seeking a stylish and practical SUV
+    - Families looking for a comfortable and well-equipped vehicle
+    - Those seeking a reliable and efficient hybrid SUV
+
+  highlights:
+    - Hybrid powertrain for improved fuel economy
+    - Luxurious and spacious interior
+    - Advanced safety and technology features
+
+  caution:
+    - Higher price point than many competitors
+    - Some models may have higher maintenance costs
