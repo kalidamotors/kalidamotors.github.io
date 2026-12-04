@@ -3250,3 +3250,30 @@
   caution:
     - Higher price point than many competitors
     - Some models may have higher maintenance costs
+
+- name: Lexus GX 550
+  slug: lexus-gx-550
+  estimated_total_cost: 16715000
+  costs:
+    cnf: 9000000
+    customs: 7000000
+    clearance: 150000
+    service_fee: 565000
+  category: Full-size SUV
+  image: /assets/images/vehicles/cars/gx550.jpeg
+
+  short_description: A luxurious and powerful full-size SUV that combines off-road capability, advanced technology, and elegant design.
+
+  ideal_for:
+    - Families seeking a spacious and comfortable SUV
+    - Off-road enthusiasts looking for a capable vehicle
+    - Those seeking a reliable and premium full-size SUV
+
+  highlights:
+    - Powerful V8 engine for strong performance
+    - Luxurious and spacious interior
+    - Advanced safety and technology features
+
+  caution:
+    - Higher price point than many competitors
+    - Some models may have higher maintenance costs 
