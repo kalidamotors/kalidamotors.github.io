@@ -265,4 +265,38 @@ deals:
       - assets/images/vehicles/deals/forester_3.jpeg
       - assets/images/vehicles/deals/forester_4.jpeg
       - assets/images/vehicles/deals/forester_5.jpeg
+
+  - id: suzuki-alto-2020-l9m6
+    title: Suzuki Alto
+    subtitle: 660CC Auto
+    price: KES 810,000
+    costs:
+      cnf: 420000
+      customs: 23000
+      clearance: 80000
+      service_fee: 80000
+    savings_text: Save KES 150,000 vs Local
+    badge: Direct Import Deal
+    cta_text: Grab this deal
+    year: "2020"
+    grade: "4"
+    mileage: "101000 km"
+    fuel: "Petrol"
+    transmission: "Auto"
+    engine_size: "660CC"
+    drive_type: "FWD"
+    color: "White"
+    seats: "5 Seater"
+    chassis_id: "HA36V"
+    engine_model: "K10B"
+    airbags: "2 (Front)"
+    wheel_size: "14-inch Alloy Wheels"
+    safety_systems: "ABS, EBD, Brake Assist"
+    doors: "5"
+    efficiency: "18-20 km/l"
+    images:
+      - assets/images/vehicles/deals/alto_1.jpeg
+      - assets/images/vehicles/deals/alto_2.jpeg
+      - assets/images/vehicles/deals/alto_3.jpeg
+      - assets/images/vehicles/deals/alto_4.jpeg
     
