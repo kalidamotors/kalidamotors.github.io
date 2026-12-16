@@ -3277,3 +3277,30 @@
   caution:
     - Higher price point than many competitors
     - Some models may have higher maintenance costs 
+
+- name: Toyota Land Cruiser GR Sport
+  slug: toyota-land-cruiser-gr-sport
+  estimated_total_cost: 13113715
+  costs:
+    cnf: 8200000
+    customs: 4313715
+    clearance: 150000
+    service_fee: 450000
+  category: Full-size SUV
+  image: /assets/images/vehicles/cars/landcruiser_gr_sport.jpeg
+
+  short_description: A rugged and powerful full-size SUV that combines off-road capability, advanced technology, and a bold design.
+
+  ideal_for:
+    - Off-road enthusiasts seeking a capable and durable SUV
+    - Families looking for a spacious and comfortable vehicle
+    - Those seeking a reliable and premium full-size SUV
+
+  highlights:
+    - Powerful engine for strong performance
+    - Advanced off-road and safety features
+    - Spacious and well-equipped interior
+
+  caution:
+    - Higher price point than many competitors
+    - Some models may have higher maintenance costs
