@@ -3304,3 +3304,30 @@
   caution:
     - Higher price point than many competitors
     - Some models may have higher maintenance costs
+
+- name: Honda Accord
+  slug: honda-accord
+  estimated_total_cost: 2841377
+  costs:
+    cnf: 1550000
+    customs: 1131377
+    clearance: 80000
+    service_fee: 80000
+  category: Sedan
+  image: /assets/images/vehicles/cars/accord.jpeg
+
+  short_description: A stylish and fuel-efficient sedan that combines advanced technology, comfort, and reliable performance.
+
+  ideal_for:
+    - Urban commuters seeking a comfortable and efficient sedan
+    - Families looking for a reliable and well-equipped vehicle
+    - Those seeking a premium and practical sedan
+
+  highlights:
+    - Hybrid powertrain for improved fuel economy
+    - Spacious and comfortable interior
+    - Advanced safety and technology features
+
+  caution:
+    - Higher price point than many competitors
+    - Some models may have higher maintenance costs
