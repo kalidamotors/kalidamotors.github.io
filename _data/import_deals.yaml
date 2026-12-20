@@ -153,7 +153,7 @@ deals:
   #   price: KES 2,450,000
   #   costs:
   #     cnf: 1600000
-  #     customs: 650000
+  #     customs: 1131377
   #     clearance: 85000
   #     service_fee: 100000
   #   savings_text: Save KES 400,000 vs Local
@@ -182,37 +182,42 @@ deals:
   #     - assets/images/vehicles/deals/accord_4.jpeg
   #     - assets/images/vehicles/deals/accord_5.jpeg
 
-  # - id: volvo-xc60-2020-l8m8
-  #   title: Volvo XC60
-  #   subtitle: T5 Inscription
-  #   price: KES 4,200,000
-  #   costs:
-  #     cnf: 2500000
-  #     customs: 1200000
-  #     clearance: 85000
-  #     service_fee: 100000
-  #   savings_text: Save KES 500,000 vs Local
-  #   badge: Direct Import Deal
-  #   cta_text: Grab this deal
-  #   year: "2020"
-  #   grade: "4"
-  #   mileage: "120k km"
-  #   fuel: "Petrol"
-  #   transmission: "Auto"
-  #   engine_size: "2L"
-  #   drive_type: "AWD"
-  #   color: "Black"
-  #   seats: "5 Seater"
-  #   chassis_id: "YV1"
-  #   engine_model: "B4204T"
-  #   airbags: "6 (Front, Side, Curtain)"
-  #   wheel_size: "18-inch Alloy Wheels"
-  #   safety_systems: "ABS, EBD, Brake Assist, Lane Assist"
-  #   doors: "5"
-  #   efficiency: "12-14 km/l"
-  #   images:
-  #     - assets/images/vehicles/deals/xc60_1.jpeg
-  #     - assets/images/vehicles/deals/xc60_2.jpeg
-  #     - assets/images/vehicles/deals/xc60_3.jpeg
-  #     - assets/images/vehicles/deals/xc60_4.jpeg
-  #     - assets/images/vehicles/deals/xc60_5.jpeg
+  - id: subaru-xv-2020-l8m9
+    title: Subaru XV
+    subtitle: 2.0i-L EyeSight
+    price: KES 2,060,000
+    costs:
+      cnf: 1200000
+      customs: 700000
+      clearance: 80000
+      service_fee: 80000
+    savings_text: Save KES 500,000 vs Local
+    badge: Direct Import Deal
+    cta_text: Grab this deal
+    year: "2020"
+    grade: "4"
+    mileage: "132k km"
+    fuel: "Petrol Mild Hybrid"
+    transmission: "Auto"
+    engine_size: "2.0L"
+    drive_type: "AWD"
+    color: "Crystal White"
+    seats: "5 Seater"
+    chassis_id: "5AA-GTE"
+    engine_model: "FB20"
+    airbags: "6 (Front, Side, Curtain)"
+    wheel_size: "17-inch Alloy Wheels"
+    safety_systems: "ABS, EBD, Brake Assist, Lane Assist"
+    doors: "5"
+    efficiency: "14-16 km/l"
+    images:
+      - assets/images/vehicles/deals/xv_1.jpeg
+      - assets/images/vehicles/deals/xv_2.jpeg
+      - assets/images/vehicles/deals/xv_3.jpeg
+      - assets/images/vehicles/deals/xv_4.jpeg
+      - assets/images/vehicles/deals/xv_5.jpeg
+      - assets/images/vehicles/deals/xv_6.jpeg
+      - assets/images/vehicles/deals/xv_7.jpeg
+      - assets/images/vehicles/deals/xv_8.jpeg
+      - assets/images/vehicles/deals/xv_9.jpeg
+      - assets/images/vehicles/deals/xv_10.jpeg

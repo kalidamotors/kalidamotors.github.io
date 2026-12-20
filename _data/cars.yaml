@@ -3307,12 +3307,12 @@
 
 - name: Honda Accord
   slug: honda-accord
-  estimated_total_cost: 2841377
+  estimated_total_cost: 2861377
   costs:
     cnf: 1550000
     customs: 1131377
     clearance: 80000
-    service_fee: 80000
+    service_fee: 100000
   category: Sedan
   image: /assets/images/vehicles/cars/accord.jpeg
 
@@ -3331,3 +3331,4 @@
   caution:
     - Higher price point than many competitors
     - Some models may have higher maintenance costs
+
